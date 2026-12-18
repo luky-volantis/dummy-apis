@@ -1,0 +1,73 @@
+{
+  "data": [
+    {
+      "customer_id": "BSI-0001234567",
+      "nama": "Ahmad Fauzi",
+      "gender": "L",
+      "tanggal_lahir": "1994-03-12",
+      "age": 32,
+      "age_group": "26-35",
+      "marital_status": "Menikah",
+      "pekerjaan": "Software Engineer",
+      "occupation_group": "Karyawan Swasta",
+      "email_address": "ahmad.fauzi@example.com",
+      "no_hp": "+6281234567890",
+      "account_balance": 85250000.00,
+      "balance_segment": "High",
+      "last_transaction_date": "2026-12-15",
+      "days_since_last_transaction": 3,
+      "last_transaction_type": "QRIS",
+      "transaction_frequency": [
+        {
+          "period": "30d",
+          "period_start": "2026-11-18",
+          "period_end": "2026-12-17",
+          "count": 42
+        },
+        {
+          "period": "90d",
+          "period_start": "2026-09-19",
+          "period_end": "2026-12-17",
+          "count": 118
+        }
+      ],
+      "merchant_information": [
+        {
+          "merchant_name": "Traveloka",
+          "merchant_segment": "Travel",
+          "related_product": "Tiket Pesawat",
+          "period": "30d",
+          "period_start": "2026-11-18",
+          "period_end": "2026-12-17",
+          "transaction_count": 3
+        },
+        {
+          "merchant_name": "Tokopedia",
+          "merchant_segment": "Technology",
+          "related_product": "Gadget",
+          "period": "30d",
+          "period_start": "2026-11-18",
+          "period_end": "2026-12-17",
+          "transaction_count": 5
+        }
+      ],
+      "subscribed_products": [
+        {
+          "product_code": "TAB-WADIAH",
+          "product_name": "BSI Tabungan Wadiah",
+          "subscription_tier": "Prioritas",
+          "subs_from_date": "2021-06-01"
+        },
+        {
+          "product_code": "BSI-MOBILE",
+          "product_name": "BSI Mobile",
+          "subscription_tier": "Regular",
+          "subs_from_date": "2021-06-01"
+        }
+      ],
+      "city": "Kota Bandung",
+      "province": "Jawa Barat",
+      "updated_at": "2026-12-18T01:00:00Z"
+    }
+  ]
+}
